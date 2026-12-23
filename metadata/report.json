@@ -1,0 +1,24 @@
+{
+  "report_id": "2026-274",
+  "repo_name": "verasight-report-2026-274",
+  "title": "Verasight APPAM Omnibus Survey #2026-274",
+  "wave_id": "2026-274",
+  "survey_id": "2026-274",
+  "source_report_url": "https://reports.verasight.io/r/appam-2026",
+  "data_library_url": "https://data.verasight.io/",
+  "field_dates": {
+    "start": "2026-11-30",
+    "end": "2026-12-07"
+  },
+  "population": "US adults age 18+",
+  "mode": "online panel (Verasight Community)",
+  "sponsor": "Verasight",
+  "aapor_transparency": true,
+  "question_count": 37,
+  "modules": [
+    "Verasight APPAM Omnibus Survey #2026-274"
+  ],
+  "source_report_urls": [
+    "https://reports.verasight.io/r/appam-2026"
+  ]
+}

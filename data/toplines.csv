@@ -1,0 +1,195 @@
+question_id,option_id,option_label,weighted_share,weighted_percent,weighted_n,unweighted_n,is_missing,source_url
+2026-274_q1,1,Strongly favor,0.3974220156686484,39.74,397.4220156686606,399,false,https://reports.verasight.io/r/appam-2026#q-1
+2026-274_q1,2,Somewhat favor,0.2510123923522125,25.1,251.01239235222022,250,false,https://reports.verasight.io/r/appam-2026#q-1
+2026-274_q1,3,Somewhat oppose,0.10206457956684349,10.21,102.06457956684663,99,false,https://reports.verasight.io/r/appam-2026#q-1
+2026-274_q1,4,Strongly oppose,0.1843732209075623,18.44,184.373220907568,189,false,https://reports.verasight.io/r/appam-2026#q-1
+2026-274_q1,5,Unsure,0.0651277915047334,6.51,65.1277915047354,63,false,https://reports.verasight.io/r/appam-2026#q-1
+2026-274_q10,1,Strongly agree,0.16218651946746612,16.22,162.18651946747113,163,false,https://reports.verasight.io/r/appam-2026#q-10
+2026-274_q10,2,Somewhat agree,0.3335793101556074,33.36,333.57931015561763,351,false,https://reports.verasight.io/r/appam-2026#q-10
+2026-274_q10,3,Neither agree or disagree,0.21389257330625486,21.39,213.89257330626145,207,false,https://reports.verasight.io/r/appam-2026#q-10
+2026-274_q10,4,Somewhat disagree,0.13427880919786414,13.43,134.27880919786827,137,false,https://reports.verasight.io/r/appam-2026#q-10
+2026-274_q10,5,Strongly disagree,0.15606278787280753,15.61,156.06278787281235,142,false,https://reports.verasight.io/r/appam-2026#q-10
+2026-274_q11,1,None,0.24202454629060371,24.2,242.02454629061117,241,false,https://reports.verasight.io/r/appam-2026#q-11
+2026-274_q11,2,Less than an hour,0.3586974394997669,35.87,358.69743949977794,367,false,https://reports.verasight.io/r/appam-2026#q-11
+2026-274_q11,3,1-3 hours,0.2149412328534454,21.49,214.94123285345202,209,false,https://reports.verasight.io/r/appam-2026#q-11
+2026-274_q11,4,4-7 hours,0.09476678313463782,9.48,94.76678313464075,96,false,https://reports.verasight.io/r/appam-2026#q-11
+2026-274_q11,5,8-11 hours,0.0457407608221381,4.57,45.74076082213951,44,false,https://reports.verasight.io/r/appam-2026#q-11
+2026-274_q11,6,12-15 hours,0.023179641808888585,2.32,23.1796418088893,23,false,https://reports.verasight.io/r/appam-2026#q-11
+2026-274_q11,7,16 hours +,0.02064959559051957,2.06,20.649595590520207,20,false,https://reports.verasight.io/r/appam-2026#q-11
+2026-274_q12,1,Very poor,0.05047399497275343,5.05,50.47399497275498,51,false,https://reports.verasight.io/r/appam-2026#q-12
+2026-274_q12,2,Poor,0.11622490869930127,11.62,116.22490869930485,116,false,https://reports.verasight.io/r/appam-2026#q-12
+2026-274_q12,3,Neutral,0.23724998439375855,23.72,237.24998439376586,227,false,https://reports.verasight.io/r/appam-2026#q-12
+2026-274_q12,4,Good,0.20262524388476003,20.26,202.62524388476626,197,false,https://reports.verasight.io/r/appam-2026#q-12
+2026-274_q12,5,Very good,0.12604403104835218,12.6,126.04403104835606,122,false,https://reports.verasight.io/r/appam-2026#q-12
+2026-274_q12,6,Not applicable; I'm retired/not planning to work in the future,0.2673818370010746,26.74,267.38183700108283,287,false,https://reports.verasight.io/r/appam-2026#q-12
+2026-274_q13,1,Very acceptable,0.0457792926857051,4.58,45.779292685706515,45,false,https://reports.verasight.io/r/appam-2026#q-13
+2026-274_q13,2,Somewhat acceptable,0.14527592880811463,14.53,145.27592880811912,144,false,https://reports.verasight.io/r/appam-2026#q-13
+2026-274_q13,3,Neither acceptable nor unacceptable,0.16855498000254748,16.86,168.55498000255267,157,false,https://reports.verasight.io/r/appam-2026#q-13
+2026-274_q13,4,Somewhat unacceptable,0.24357732751997777,24.36,243.57732751998526,251,false,https://reports.verasight.io/r/appam-2026#q-13
+2026-274_q13,5,Very unacceptable,0.3968124709836551,39.68,396.8124709836673,403,false,https://reports.verasight.io/r/appam-2026#q-13
+2026-274_q14,1,Cost of housing,0.12013731365376543,12.01,120.13731365376913,113,false,https://reports.verasight.io/r/appam-2026#q-14
+2026-274_q14,2,Public schools,0.020690211356945862,2.07,20.6902113569465,18,false,https://reports.verasight.io/r/appam-2026#q-14
+2026-274_q14,3,State politics and social policies,0.18654722670694546,18.65,186.5472267069512,191,false,https://reports.verasight.io/r/appam-2026#q-14
+2026-274_q14,4,Reliability of the power grid,0.05080857838689135,5.08,50.80857838689292,52,false,https://reports.verasight.io/r/appam-2026#q-14
+2026-274_q14,5,Jobs and wages,0.10452010122056112,10.45,104.52010122056434,97,false,https://reports.verasight.io/r/appam-2026#q-14
+2026-274_q14,6,Nothing: I would not consider a move to Texas for any reason,0.3884487532647285,38.84,388.44875326474045,405,false,https://reports.verasight.io/r/appam-2026#q-14
+2026-274_q14,7,I would already consider moving to Texas or currently live there,0.12884781541016235,12.88,128.84781541016633,124,false,https://reports.verasight.io/r/appam-2026#q-14
+2026-274_q15,1,Spend much more,0.16382491977994923,16.38,163.82491977995429,173,false,https://reports.verasight.io/r/appam-2026#q-15
+2026-274_q15,2,Spend more,0.3575266619887819,35.75,357.5266619887929,363,false,https://reports.verasight.io/r/appam-2026#q-15
+2026-274_q15,3,Spend the same,0.2188560519321618,21.89,218.85605193216853,209,false,https://reports.verasight.io/r/appam-2026#q-15
+2026-274_q15,4,Spend less,0.08228484646945208,8.23,82.28484646945462,84,false,https://reports.verasight.io/r/appam-2026#q-15
+2026-274_q15,5,Spend much less,0.07494875012087776,7.49,74.94875012088006,74,false,https://reports.verasight.io/r/appam-2026#q-15
+2026-274_q15,6,Not sure,0.10255876970877727,10.26,102.55876970878043,97,false,https://reports.verasight.io/r/appam-2026#q-15
+2026-274_q16,1,"Approach A - Residents vote on projects, benefiting 8,000 people",0.6184262344756861,61.84,618.4262344757052,622,false,https://reports.verasight.io/r/appam-2026#q-16
+2026-274_q16,2,"Approach B - AI recommends projects, benefiting 10,000 people",0.1929815304857902,19.3,192.98153048579616,194,false,https://reports.verasight.io/r/appam-2026#q-16
+2026-274_q16,3,No preference,0.09344114121822608,9.34,93.44114121822896,86,false,https://reports.verasight.io/r/appam-2026#q-16
+2026-274_q16,4,Not sure,0.09515109382029764,9.52,95.15109382030057,98,false,https://reports.verasight.io/r/appam-2026#q-16
+2026-274_q17,1,Money worries and the cost of living,0.7680966099698895,76.81,768.0966099699132,772,false,https://reports.verasight.io/r/appam-2026#q-17
+2026-274_q17,2,"Weaker family, community, and religious life",0.43547300347920576,43.55,435.4730034792192,439,false,https://reports.verasight.io/r/appam-2026#q-17
+2026-274_q17,3,Social media and smartphones,0.5122272607789257,51.22,512.2272607789414,515,false,https://reports.verasight.io/r/appam-2026#q-17
+2026-274_q17,4,Political division,0.5999497277723866,59.99,599.9497277724051,616,false,https://reports.verasight.io/r/appam-2026#q-17
+2026-274_q17,5,Poor health and addiction,0.43578459392921165,43.58,435.7845939292251,424,false,https://reports.verasight.io/r/appam-2026#q-17
+2026-274_q17,6,"External threats like war, technology, and climate change",0.5040089852552225,50.4,504.0089852552381,510,false,https://reports.verasight.io/r/appam-2026#q-17
+2026-274_q17,7,I don't think Americans are less hopeful,0.028261786632165598,2.83,28.26178663216647,26,false,https://reports.verasight.io/r/appam-2026#q-17
+2026-274_q17,8,Not sure,0.05259195841701619,5.26,52.59195841701781,49,false,https://reports.verasight.io/r/appam-2026#q-17
+2026-274_q18,1,Strongly support,0.048892522678722954,4.89,48.89252267872446,46,false,https://reports.verasight.io/r/appam-2026#q-18
+2026-274_q18,2,Somewhat support,0.13319366543550282,13.32,133.19366543550692,131,false,https://reports.verasight.io/r/appam-2026#q-18
+2026-274_q18,3,Neither support nor oppose,0.4192961692251232,41.93,419.2961692251361,422,false,https://reports.verasight.io/r/appam-2026#q-18
+2026-274_q18,4,Somewhat oppose,0.16855952600151625,16.86,168.55952600152145,172,false,https://reports.verasight.io/r/appam-2026#q-18
+2026-274_q18,5,Strongly oppose,0.16723945797848844,16.72,167.2394579784936,170,false,https://reports.verasight.io/r/appam-2026#q-18
+2026-274_q18,6,Unsure,0.06281865868064637,6.28,62.818658680648305,59,false,https://reports.verasight.io/r/appam-2026#q-18
+2026-274_q19,1,Strongly support,0.34365653872541196,34.37,343.65653872542254,342,false,https://reports.verasight.io/r/appam-2026#q-19
+2026-274_q19,2,Support,0.24927988505018522,24.93,249.27988505019292,250,false,https://reports.verasight.io/r/appam-2026#q-19
+2026-274_q19,3,Neither support nor oppose,0.14924533112000105,14.92,149.24533112000563,143,false,https://reports.verasight.io/r/appam-2026#q-19
+2026-274_q19,4,Oppose,0.1448192894070783,14.48,144.81928940708278,150,false,https://reports.verasight.io/r/appam-2026#q-19
+2026-274_q19,5,Strongly oppose,0.11299895569732349,11.3,112.99895569732698,115,false,https://reports.verasight.io/r/appam-2026#q-19
+2026-274_q2,1,Stores need to stock more varieties of foods,0.056919045538802414,5.69,56.91904553880417,56,false,https://reports.verasight.io/r/appam-2026#q-2
+2026-274_q2,2,More people are subject to work requirements,0.6201207691865512,62.01,620.1207691865703,630,false,https://reports.verasight.io/r/appam-2026#q-2
+2026-274_q2,3,Work requirements increased from 20 hours/week to 30 hours/week,0.321891164202988,32.19,321.8911642029979,309,false,https://reports.verasight.io/r/appam-2026#q-2
+2026-274_q2,4,People will receive smaller benefits,0.3352913359317703,33.53,335.2913359317806,340,false,https://reports.verasight.io/r/appam-2026#q-2
+2026-274_q2,5,States are paying more to operate SNAP,0.17628818209195415,17.63,176.28818209195958,184,false,https://reports.verasight.io/r/appam-2026#q-2
+2026-274_q2,6,Not sure,0.21496813667287404,21.5,214.96813667288066,214,false,https://reports.verasight.io/r/appam-2026#q-2
+2026-274_q20,1,Favor,0.49178366808565127,49.18,491.7836680856664,508,false,https://reports.verasight.io/r/appam-2026#q-20
+2026-274_q20,2,Oppose,0.35435150108093116,35.44,354.35150108094206,350,false,https://reports.verasight.io/r/appam-2026#q-20
+2026-274_q20,3,Not sure,0.15386483083341762,15.39,153.86483083342236,142,false,https://reports.verasight.io/r/appam-2026#q-20
+2026-274_q21,1,In person on Election Day,0.33620210025529224,33.62,336.2021002553026,336,false,https://reports.verasight.io/r/appam-2026#q-21
+2026-274_q21,2,In person before Election Day,0.26156920997966077,26.16,261.5692099796688,265,false,https://reports.verasight.io/r/appam-2026#q-21
+2026-274_q21,3,Using a mail or absentee ballot,0.2911781954350156,29.12,291.1781954350246,301,false,https://reports.verasight.io/r/appam-2026#q-21
+2026-274_q21,4,No preference,0.07692454834547877,7.69,76.92454834548114,69,false,https://reports.verasight.io/r/appam-2026#q-21
+2026-274_q21,5,Not sure,0.03412594598455268,3.41,34.12594598455373,29,false,https://reports.verasight.io/r/appam-2026#q-21
+2026-274_q22,1,Yes,0.09067547306486831,9.07,90.6754730648711,90,false,https://reports.verasight.io/r/appam-2026#q-22
+2026-274_q22,2,No,0.8795026996010951,87.95,879.5026996011221,887,false,https://reports.verasight.io/r/appam-2026#q-22
+2026-274_q22,3,Not sure,0.029821827334036648,2.98,29.821827334037568,23,false,https://reports.verasight.io/r/appam-2026#q-22
+2026-274_q23,1,Yes,0.19815351304505166,19.82,198.15351304505776,183,false,https://reports.verasight.io/r/appam-2026#q-23
+2026-274_q23,2,No,0.7308822012252766,73.09,730.8822012252991,746,false,https://reports.verasight.io/r/appam-2026#q-23
+2026-274_q23,3,Not sure/Don't know,0.07096428572967178,7.1,70.96428572967397,71,false,https://reports.verasight.io/r/appam-2026#q-23
+2026-274_q24,1,I did not pursue a college-level education,0.2827785944524654,28.28,282.7785944524741,253,false,https://reports.verasight.io/r/appam-2026#q-24
+2026-274_q24,2,0,0.2380374339463428,23.8,238.03743394635015,244,false,https://reports.verasight.io/r/appam-2026#q-24
+2026-274_q24,3,1,0.21155784099147976,21.16,211.55784099148627,222,false,https://reports.verasight.io/r/appam-2026#q-24
+2026-274_q24,4,2,0.17060043017482457,17.06,170.60043017482982,179,false,https://reports.verasight.io/r/appam-2026#q-24
+2026-274_q24,5,3+,0.0865047879450527,8.65,86.50478794505537,92,false,https://reports.verasight.io/r/appam-2026#q-24
+2026-274_q24,6,Other,0.010520912489834805,1.05,10.52091248983513,10,false,https://reports.verasight.io/r/appam-2026#q-24
+2026-274_q25,1,Much worse off than expected,0.1488931004204357,14.89,148.89310042044028,149,false,https://reports.verasight.io/r/appam-2026#q-25
+2026-274_q25,2,Slightly worse off than expected,0.18983685011578733,18.98,189.83685011579317,178,false,https://reports.verasight.io/r/appam-2026#q-25
+2026-274_q25,3,About average,0.3321792924887255,33.22,332.17929248873577,327,false,https://reports.verasight.io/r/appam-2026#q-25
+2026-274_q25,4,Slightly better off than expected,0.20355134604536199,20.36,203.55134604536826,220,false,https://reports.verasight.io/r/appam-2026#q-25
+2026-274_q25,5,Much better off than expected,0.09143941751391436,9.14,91.43941751391718,96,false,https://reports.verasight.io/r/appam-2026#q-25
+2026-274_q25,6,Not sure,0.034099993415775104,3.41,34.099993415776154,30,false,https://reports.verasight.io/r/appam-2026#q-25
+2026-274_q26,1,1 - Totally disagree,0.44964520726992857,44.96,449.64520726994243,447,false,https://reports.verasight.io/r/appam-2026#q-26
+2026-274_q26,2,2,0.17746271445354123,17.75,177.46271445354668,188,false,https://reports.verasight.io/r/appam-2026#q-26
+2026-274_q26,3,3,0.14822735697273465,14.82,148.22735697273922,146,false,https://reports.verasight.io/r/appam-2026#q-26
+2026-274_q26,4,4,0.13100597624419663,13.1,131.00597624420067,128,false,https://reports.verasight.io/r/appam-2026#q-26
+2026-274_q26,5,5,0.05131916062050863,5.13,51.31916062051022,52,false,https://reports.verasight.io/r/appam-2026#q-26
+2026-274_q26,6,6,0.018151811582632914,1.82,18.151811582633474,17,false,https://reports.verasight.io/r/appam-2026#q-26
+2026-274_q26,7,7 - Totally agree,0.0241877728564574,2.42,24.187772856458146,22,false,https://reports.verasight.io/r/appam-2026#q-26
+2026-274_q27,1,"Yes, there is a federally qualified health center near me",0.21871472127670233,21.87,218.71472127670907,216,false,https://reports.verasight.io/r/appam-2026#q-27
+2026-274_q27,2,"No, the closest federally qualified health center is far away from me",0.07053508462130388,7.05,70.53508462130605,64,false,https://reports.verasight.io/r/appam-2026#q-27
+2026-274_q27,3,"No, I don't know of any federally qualified health centers near me",0.2723983564292294,27.24,272.39835642923777,280,false,https://reports.verasight.io/r/appam-2026#q-27
+2026-274_q27,4,I'm not sure,0.4383518376727644,43.84,438.35183767277795,440,false,https://reports.verasight.io/r/appam-2026#q-27
+2026-274_q28,1,"Cable internet (for example: Xfinity, Spectrum, Cox, Optimum)",0.3970694179276194,39.71,397.06941792763166,407,false,https://reports.verasight.io/r/appam-2026#q-28
+2026-274_q28,2,"Fiber-optic internet (Verizon Fios, AT&T Fiber, Google Fiber, Frontier Fiber, etc.)",0.30669784457130117,30.67,306.6978445713106,314,false,https://reports.verasight.io/r/appam-2026#q-28
+2026-274_q28,3,"DSL or phone-line internet (CenturyLink, Frontier DSL, older AT&T service)",0.028735754618402366,2.87,28.735754618403252,29,false,https://reports.verasight.io/r/appam-2026#q-28
+2026-274_q28,4,"5G or cellular home internet (a plug-in gateway box that connects to a cell network; for example T-Mobile Home Internet, Verizon 5G Home, AT&T Internet Air)",0.157348959201182,15.73,157.34895920118686,153,false,https://reports.verasight.io/r/appam-2026#q-28
+2026-274_q28,5,"Satellite internet (Starlink, HughesNet, Viasat)",0.031630462703523744,3.16,31.630462703524717,29,false,https://reports.verasight.io/r/appam-2026#q-28
+2026-274_q28,6,Cell phone/smartphone hotspot only (only use your phone's data plan or a portable hotspot),0.046856097871790875,4.69,46.85609787179232,41,false,https://reports.verasight.io/r/appam-2026#q-28
+2026-274_q28,7,None/Don't know/Other home internet,0.03166146310618047,3.17,31.66146310618144,27,false,https://reports.verasight.io/r/appam-2026#q-28
+2026-274_q29,1,"Yes, several times or more",0.11072919914472687,11.07,110.72919914473029,104,false,https://reports.verasight.io/r/appam-2026#q-29
+2026-274_q29,2,"Yes, once or twice",0.3449679938677846,34.5,344.9679938677952,350,false,https://reports.verasight.io/r/appam-2026#q-29
+2026-274_q29,3,No,0.48411765220282216,48.41,484.11765220283706,487,false,https://reports.verasight.io/r/appam-2026#q-29
+2026-274_q29,4,Not sure,0.06018515478466644,6.02,60.18515478466829,59,false,https://reports.verasight.io/r/appam-2026#q-29
+2026-274_q3,1,Yes,0.23405847419386241,23.41,234.0584741938696,211,false,https://reports.verasight.io/r/appam-2026#q-3
+2026-274_q3,2,No,0.7284696342156973,72.85,728.4696342157198,755,false,https://reports.verasight.io/r/appam-2026#q-3
+2026-274_q3,3,Prefer not to answer,0.01426159695202516,1.43,14.261596952025599,13,false,https://reports.verasight.io/r/appam-2026#q-3
+2026-274_q3,4,Not sure,0.023210294638415136,2.32,23.210294638415853,21,false,https://reports.verasight.io/r/appam-2026#q-3
+2026-274_q30,1,Yes,0.7955046598339126,79.55,795.5046598339371,821,false,https://reports.verasight.io/r/appam-2026#q-30
+2026-274_q30,2,No,0.19129959484888612,19.13,191.299594848892,167,false,https://reports.verasight.io/r/appam-2026#q-30
+2026-274_q30,3,Prefer not to answer,0.0131957453172013,1.32,13.195745317201707,12,false,https://reports.verasight.io/r/appam-2026#q-30
+2026-274_q31,1,Yes,0.7124820769132473,71.25,712.4820769132692,719,false,https://reports.verasight.io/r/appam-2026#q-31
+2026-274_q31,2,No,0.15174595132746377,15.17,151.74595132746845,151,false,https://reports.verasight.io/r/appam-2026#q-31
+2026-274_q31,3,Not sure,0.13577197175928896,13.58,135.77197175929314,130,false,https://reports.verasight.io/r/appam-2026#q-31
+2026-274_q32,1,Affordability,0.5447320608029994,54.47,544.7320608030162,542,false,https://reports.verasight.io/r/appam-2026#q-32
+2026-274_q32,2,Taxes,0.20020824321390385,20.02,200.20824321391,212,false,https://reports.verasight.io/r/appam-2026#q-32
+2026-274_q32,3,Other,0.1297756893889827,12.98,129.7756893889867,130,false,https://reports.verasight.io/r/appam-2026#q-32
+2026-274_q32,4,I don't consider economic policies of a particular candidate,0.12528400659411404,12.53,125.2840065941179,116,false,https://reports.verasight.io/r/appam-2026#q-32
+2026-274_q33,1,Mental health preparation,0.6447251368393491,64.47,644.7251368393689,655,false,https://reports.verasight.io/r/appam-2026#q-33
+2026-274_q33,2,Human connection and dignity while reestablishing stability,0.6270203965554837,62.7,627.020396555503,642,false,https://reports.verasight.io/r/appam-2026#q-33
+2026-274_q33,3,Guidance and navigation with technology and device access,0.5240642974314136,52.41,524.0642974314297,545,false,https://reports.verasight.io/r/appam-2026#q-33
+2026-274_q33,4,"Continuity (""No Abandonment"")",0.47144438001696887,47.14,471.4443800169834,490,false,https://reports.verasight.io/r/appam-2026#q-33
+2026-274_q33,5,Trusted follow-through,0.5396487262380558,53.96,539.6487262380724,552,false,https://reports.verasight.io/r/appam-2026#q-33
+2026-274_q33,6,Active college and employment navigation,0.5021221869911608,50.21,502.12218699117636,513,false,https://reports.verasight.io/r/appam-2026#q-33
+2026-274_q33,7,Not sure,0.12921127008309546,12.92,129.21127008309944,119,false,https://reports.verasight.io/r/appam-2026#q-33
+2026-274_q34,1,90% or more through work-based experience,0.30385788569595884,30.39,303.8578856959682,309,false,https://reports.verasight.io/r/appam-2026#q-34
+2026-274_q34,2,70-89% through work-based experience,0.22192787321334634,22.19,221.92787321335317,230,false,https://reports.verasight.io/r/appam-2026#q-34
+2026-274_q34,3,50-69% through work-based experience,0.17377519491952523,17.38,173.77519491953058,177,false,https://reports.verasight.io/r/appam-2026#q-34
+2026-274_q34,4,30-49% through work-based experience,0.07092302626507817,7.09,70.92302626508035,67,false,https://reports.verasight.io/r/appam-2026#q-34
+2026-274_q34,5,10-29% through work-based experience,0.024896828319796466,2.49,24.896828319797233,24,false,https://reports.verasight.io/r/appam-2026#q-34
+2026-274_q34,6,9% or less through work-based experience,0.01602549893843775,1.6,16.025498938438243,15,false,https://reports.verasight.io/r/appam-2026#q-34
+2026-274_q34,7,Not sure,0.04695213602176451,4.7,46.95213602176596,41,false,https://reports.verasight.io/r/appam-2026#q-34
+2026-274_q34,8,I don't work,0.14164155662609276,14.16,141.64155662609713,137,false,https://reports.verasight.io/r/appam-2026#q-34
+2026-274_q35,1,Very satisfied,0.11184142369777639,11.18,111.84142369777983,116,false,https://reports.verasight.io/r/appam-2026#q-35
+2026-274_q35,2,Satisfied,0.29085330409576604,29.09,290.853304095775,298,false,https://reports.verasight.io/r/appam-2026#q-35
+2026-274_q35,3,Neither satisfied nor dissatisfied,0.23616568152194115,23.62,236.16568152194841,224,false,https://reports.verasight.io/r/appam-2026#q-35
+2026-274_q35,4,Dissatisfied,0.18210946053573226,18.21,182.10946053573787,191,false,https://reports.verasight.io/r/appam-2026#q-35
+2026-274_q35,5,Very dissatisfied,0.1014364335295689,10.14,101.43643352957201,104,false,https://reports.verasight.io/r/appam-2026#q-35
+2026-274_q35,6,Not sure/I didn't vote in 2024,0.07759369661921535,7.76,77.59369661921774,67,false,https://reports.verasight.io/r/appam-2026#q-35
+2026-274_q36,1,Much better,0.18526598277079948,18.53,185.26598277080518,200,false,https://reports.verasight.io/r/appam-2026#q-36
+2026-274_q36,2,Somewhat better,0.23846281345074355,23.85,238.4628134507509,241,false,https://reports.verasight.io/r/appam-2026#q-36
+2026-274_q36,3,Same,0.17145968641560938,17.15,171.45968641561467,161,false,https://reports.verasight.io/r/appam-2026#q-36
+2026-274_q36,4,Somewhat worse,0.12295493076520536,12.3,122.95493076520916,123,false,https://reports.verasight.io/r/appam-2026#q-36
+2026-274_q36,5,Much worse,0.16642652614158587,16.64,166.426526141591,169,false,https://reports.verasight.io/r/appam-2026#q-36
+2026-274_q36,6,Not sure,0.11543006045605636,11.54,115.43006045605992,106,false,https://reports.verasight.io/r/appam-2026#q-36
+2026-274_q37,1,There is no safe amount of alcohol consumption during any point in pregnancy - any amount has the potential to be harmful.,0.8433403713079853,84.33,843.3403713080113,847,false,https://reports.verasight.io/r/appam-2026#q-37
+2026-274_q37,2,"While alcohol can be harmful, consumption early in pregnancy is less likely to be harmful.",0.04301929564885391,4.3,43.019295648855234,42,false,https://reports.verasight.io/r/appam-2026#q-37
+2026-274_q37,3,"While alcohol can be harmful, consumption late in pregnancy is less likely to be harmful.",0.03245968623948731,3.25,32.45968623948831,29,false,https://reports.verasight.io/r/appam-2026#q-37
+2026-274_q37,4,"A modest amount of alcohol, such as one drink per week, is safe during any point in pregnancy.",0.06178494943375344,6.18,61.784949433755344,66,false,https://reports.verasight.io/r/appam-2026#q-37
+2026-274_q37,5,"Regular consumption of alcohol, such as one drink per day, is safe during any point in pregnancy.",0.013374808936820639,1.34,13.37480893682105,11,false,https://reports.verasight.io/r/appam-2026#q-37
+2026-274_q37,6,Alcohol consumption during pregnancy does not affect infant health because of a protective barrier between mother and fetus.,0.006020888433099431,0.6,6.020888433099616,5,false,https://reports.verasight.io/r/appam-2026#q-37
+2026-274_q4,1,"Giving everyone a fair shot at living there, including people moving in",0.3976902957416509,39.77,397.69029574166314,398,false,https://reports.verasight.io/r/appam-2026#q-4
+2026-274_q4,2,Putting current residents first,0.4718880823625792,47.19,471.8880823625937,473,false,https://reports.verasight.io/r/appam-2026#q-4
+2026-274_q4,3,Not sure,0.13042162189576995,13.04,130.42162189577397,129,false,https://reports.verasight.io/r/appam-2026#q-4
+2026-274_q5,1,Who makes decisions (Local officials or State agencies),0.11875942864953147,11.88,118.75942864953512,121,false,https://reports.verasight.io/r/appam-2026#q-5
+2026-274_q5,2,How decisions are made (Set rules or case-by-case basis),0.18305952579501733,18.31,183.05952579502298,188,false,https://reports.verasight.io/r/appam-2026#q-5
+2026-274_q5,3,Who can participate (All community members only or affected residents),0.1987234843142308,19.87,198.72348431423694,192,false,https://reports.verasight.io/r/appam-2026#q-5
+2026-274_q5,4,How public input is used (Whether public comments can influence the final decision),0.39157972488225395,39.16,391.579724882266,396,false,https://reports.verasight.io/r/appam-2026#q-5
+2026-274_q5,5,Not sure,0.10787783635896649,10.79,107.87783635896982,103,false,https://reports.verasight.io/r/appam-2026#q-5
+2026-274_q6,1,Ring doorbell cameras,0.21555318960963513,21.56,215.55318960964178,212,false,https://reports.verasight.io/r/appam-2026#q-6
+2026-274_q6,2,Flock cameras,0.6524290791614029,65.24,652.429079161423,647,false,https://reports.verasight.io/r/appam-2026#q-6
+2026-274_q6,3,Meta glasses,0.4662310254147352,46.62,466.2310254147496,463,false,https://reports.verasight.io/r/appam-2026#q-6
+2026-274_q6,4,Tapo security cameras,0.278845587997566,27.88,278.84558799757457,270,false,https://reports.verasight.io/r/appam-2026#q-6
+2026-274_q6,5,Your phone,0.46359729525378013,46.36,463.5972952537944,464,false,https://reports.verasight.io/r/appam-2026#q-6
+2026-274_q6,6,Not sure,0.12752531693720737,12.75,127.52531693721129,126,false,https://reports.verasight.io/r/appam-2026#q-6
+2026-274_q7,1,Ban the use of AI. Strictly enforce these regulations,0.19109256959823145,19.11,191.09256959823733,180,false,https://reports.verasight.io/r/appam-2026#q-7
+2026-274_q7,2,Change student loan repayment to make payment conditional on employment and income,0.26577633338401613,26.58,265.7763333840243,271,false,https://reports.verasight.io/r/appam-2026#q-7
+2026-274_q7,3,"Make it easier to access unemployment benefits in the case of job loss or if young workers cannot find a job (e.g., by removing earnings and work experience requirements to qualify)",0.4079297594897397,40.79,407.92975948975226,407,false,https://reports.verasight.io/r/appam-2026#q-7
+2026-274_q7,4,Remove tax breaks or other incentives for data centers (and AI companies),0.5253590250600992,52.54,525.3590250601154,543,false,https://reports.verasight.io/r/appam-2026#q-7
+2026-274_q7,5,Provide free retraining programs for all workers to ensure optimal and safe AI use,0.4289964787121851,42.9,428.9964787121983,443,false,https://reports.verasight.io/r/appam-2026#q-7
+2026-274_q7,6,"Tax AI companies and data centers, redistributing that tax revenue using an AI dividend payment to all Americans",0.5170179057084306,51.7,517.0179057084466,523,false,https://reports.verasight.io/r/appam-2026#q-7
+2026-274_q7,7,Do nothing,0.0540250281287992,5.4,54.02502812880087,52,false,https://reports.verasight.io/r/appam-2026#q-7
+2026-274_q7,8,Not sure,0.11432926601426353,11.43,114.32926601426706,107,false,https://reports.verasight.io/r/appam-2026#q-7
+2026-274_q8,1,Yes- age 5 or under,0.11394378099805574,11.39,113.94378099805925,101,false,https://reports.verasight.io/r/appam-2026#q-8
+2026-274_q8,2,Yes- age 6-11,0.12535835036266196,12.54,125.35835036266582,117,false,https://reports.verasight.io/r/appam-2026#q-8
+2026-274_q8,3,Yes- age 12-17,0.14996890914565147,15,149.96890914565608,150,false,https://reports.verasight.io/r/appam-2026#q-8
+2026-274_q8,4,No,0.7203884604725245,72.04,720.3884604725466,734,false,https://reports.verasight.io/r/appam-2026#q-8
+2026-274_q9,1,United States,0.93906375317931,93.91,939.063753179339,939,false,https://reports.verasight.io/r/appam-2026#q-9
+2026-274_q9,2,Another country or territory,0.055444074272009466,5.54,55.44407427201117,56,false,https://reports.verasight.io/r/appam-2026#q-9
+2026-274_q9,3,Prefer not to answer,0.005492172548680599,0.55,5.492172548680768,5,false,https://reports.verasight.io/r/appam-2026#q-9

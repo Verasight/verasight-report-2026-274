@@ -1,0 +1,195 @@
+question_id,option_id,option_label,is_missing
+2026-274_q1,1,Strongly favor,false
+2026-274_q1,2,Somewhat favor,false
+2026-274_q1,3,Somewhat oppose,false
+2026-274_q1,4,Strongly oppose,false
+2026-274_q1,5,Unsure,false
+2026-274_q10,1,Strongly agree,false
+2026-274_q10,2,Somewhat agree,false
+2026-274_q10,3,Neither agree or disagree,false
+2026-274_q10,4,Somewhat disagree,false
+2026-274_q10,5,Strongly disagree,false
+2026-274_q11,1,None,false
+2026-274_q11,2,Less than an hour,false
+2026-274_q11,3,1-3 hours,false
+2026-274_q11,4,4-7 hours,false
+2026-274_q11,5,8-11 hours,false
+2026-274_q11,6,12-15 hours,false
+2026-274_q11,7,16 hours +,false
+2026-274_q12,1,Very poor,false
+2026-274_q12,2,Poor,false
+2026-274_q12,3,Neutral,false
+2026-274_q12,4,Good,false
+2026-274_q12,5,Very good,false
+2026-274_q12,6,Not applicable; I'm retired/not planning to work in the future,false
+2026-274_q13,1,Very acceptable,false
+2026-274_q13,2,Somewhat acceptable,false
+2026-274_q13,3,Neither acceptable nor unacceptable,false
+2026-274_q13,4,Somewhat unacceptable,false
+2026-274_q13,5,Very unacceptable,false
+2026-274_q14,1,Cost of housing,false
+2026-274_q14,2,Public schools,false
+2026-274_q14,3,State politics and social policies,false
+2026-274_q14,4,Reliability of the power grid,false
+2026-274_q14,5,Jobs and wages,false
+2026-274_q14,6,Nothing: I would not consider a move to Texas for any reason,false
+2026-274_q14,7,I would already consider moving to Texas or currently live there,false
+2026-274_q15,1,Spend much more,false
+2026-274_q15,2,Spend more,false
+2026-274_q15,3,Spend the same,false
+2026-274_q15,4,Spend less,false
+2026-274_q15,5,Spend much less,false
+2026-274_q15,6,Not sure,false
+2026-274_q16,1,"Approach A - Residents vote on projects, benefiting 8,000 people",false
+2026-274_q16,2,"Approach B - AI recommends projects, benefiting 10,000 people",false
+2026-274_q16,3,No preference,false
+2026-274_q16,4,Not sure,false
+2026-274_q17,1,Money worries and the cost of living,false
+2026-274_q17,2,"Weaker family, community, and religious life",false
+2026-274_q17,3,Social media and smartphones,false
+2026-274_q17,4,Political division,false
+2026-274_q17,5,Poor health and addiction,false
+2026-274_q17,6,"External threats like war, technology, and climate change",false
+2026-274_q17,7,I don't think Americans are less hopeful,false
+2026-274_q17,8,Not sure,false
+2026-274_q18,1,Strongly support,false
+2026-274_q18,2,Somewhat support,false
+2026-274_q18,3,Neither support nor oppose,false
+2026-274_q18,4,Somewhat oppose,false
+2026-274_q18,5,Strongly oppose,false
+2026-274_q18,6,Unsure,false
+2026-274_q19,1,Strongly support,false
+2026-274_q19,2,Support,false
+2026-274_q19,3,Neither support nor oppose,false
+2026-274_q19,4,Oppose,false
+2026-274_q19,5,Strongly oppose,false
+2026-274_q2,1,Stores need to stock more varieties of foods,false
+2026-274_q2,2,More people are subject to work requirements,false
+2026-274_q2,3,Work requirements increased from 20 hours/week to 30 hours/week,false
+2026-274_q2,4,People will receive smaller benefits,false
+2026-274_q2,5,States are paying more to operate SNAP,false
+2026-274_q2,6,Not sure,false
+2026-274_q20,1,Favor,false
+2026-274_q20,2,Oppose,false
+2026-274_q20,3,Not sure,false
+2026-274_q21,1,In person on Election Day,false
+2026-274_q21,2,In person before Election Day,false
+2026-274_q21,3,Using a mail or absentee ballot,false
+2026-274_q21,4,No preference,false
+2026-274_q21,5,Not sure,false
+2026-274_q22,1,Yes,false
+2026-274_q22,2,No,false
+2026-274_q22,3,Not sure,false
+2026-274_q23,1,Yes,false
+2026-274_q23,2,No,false
+2026-274_q23,3,Not sure/Don't know,false
+2026-274_q24,1,I did not pursue a college-level education,false
+2026-274_q24,2,0,false
+2026-274_q24,3,1,false
+2026-274_q24,4,2,false
+2026-274_q24,5,3+,false
+2026-274_q24,6,Other,false
+2026-274_q25,1,Much worse off than expected,false
+2026-274_q25,2,Slightly worse off than expected,false
+2026-274_q25,3,About average,false
+2026-274_q25,4,Slightly better off than expected,false
+2026-274_q25,5,Much better off than expected,false
+2026-274_q25,6,Not sure,false
+2026-274_q26,1,1 - Totally disagree,false
+2026-274_q26,2,2,false
+2026-274_q26,3,3,false
+2026-274_q26,4,4,false
+2026-274_q26,5,5,false
+2026-274_q26,6,6,false
+2026-274_q26,7,7 - Totally agree,false
+2026-274_q27,1,"Yes, there is a federally qualified health center near me",false
+2026-274_q27,2,"No, the closest federally qualified health center is far away from me",false
+2026-274_q27,3,"No, I don't know of any federally qualified health centers near me",false
+2026-274_q27,4,I'm not sure,false
+2026-274_q28,1,"Cable internet (for example: Xfinity, Spectrum, Cox, Optimum)",false
+2026-274_q28,2,"Fiber-optic internet (Verizon Fios, AT&T Fiber, Google Fiber, Frontier Fiber, etc.)",false
+2026-274_q28,3,"DSL or phone-line internet (CenturyLink, Frontier DSL, older AT&T service)",false
+2026-274_q28,4,"5G or cellular home internet (a plug-in gateway box that connects to a cell network; for example T-Mobile Home Internet, Verizon 5G Home, AT&T Internet Air)",false
+2026-274_q28,5,"Satellite internet (Starlink, HughesNet, Viasat)",false
+2026-274_q28,6,Cell phone/smartphone hotspot only (only use your phone's data plan or a portable hotspot),false
+2026-274_q28,7,None/Don't know/Other home internet,false
+2026-274_q29,1,"Yes, several times or more",false
+2026-274_q29,2,"Yes, once or twice",false
+2026-274_q29,3,No,false
+2026-274_q29,4,Not sure,false
+2026-274_q3,1,Yes,false
+2026-274_q3,2,No,false
+2026-274_q3,3,Prefer not to answer,false
+2026-274_q3,4,Not sure,false
+2026-274_q30,1,Yes,false
+2026-274_q30,2,No,false
+2026-274_q30,3,Prefer not to answer,false
+2026-274_q31,1,Yes,false
+2026-274_q31,2,No,false
+2026-274_q31,3,Not sure,false
+2026-274_q32,1,Affordability,false
+2026-274_q32,2,Taxes,false
+2026-274_q32,3,Other,false
+2026-274_q32,4,I don't consider economic policies of a particular candidate,false
+2026-274_q33,1,Mental health preparation,false
+2026-274_q33,2,Human connection and dignity while reestablishing stability,false
+2026-274_q33,3,Guidance and navigation with technology and device access,false
+2026-274_q33,4,"Continuity (""No Abandonment"")",false
+2026-274_q33,5,Trusted follow-through,false
+2026-274_q33,6,Active college and employment navigation,false
+2026-274_q33,7,Not sure,false
+2026-274_q34,1,90% or more through work-based experience,false
+2026-274_q34,2,70-89% through work-based experience,false
+2026-274_q34,3,50-69% through work-based experience,false
+2026-274_q34,4,30-49% through work-based experience,false
+2026-274_q34,5,10-29% through work-based experience,false
+2026-274_q34,6,9% or less through work-based experience,false
+2026-274_q34,7,Not sure,false
+2026-274_q34,8,I don't work,false
+2026-274_q35,1,Very satisfied,false
+2026-274_q35,2,Satisfied,false
+2026-274_q35,3,Neither satisfied nor dissatisfied,false
+2026-274_q35,4,Dissatisfied,false
+2026-274_q35,5,Very dissatisfied,false
+2026-274_q35,6,Not sure/I didn't vote in 2024,false
+2026-274_q36,1,Much better,false
+2026-274_q36,2,Somewhat better,false
+2026-274_q36,3,Same,false
+2026-274_q36,4,Somewhat worse,false
+2026-274_q36,5,Much worse,false
+2026-274_q36,6,Not sure,false
+2026-274_q37,1,There is no safe amount of alcohol consumption during any point in pregnancy - any amount has the potential to be harmful.,false
+2026-274_q37,2,"While alcohol can be harmful, consumption early in pregnancy is less likely to be harmful.",false
+2026-274_q37,3,"While alcohol can be harmful, consumption late in pregnancy is less likely to be harmful.",false
+2026-274_q37,4,"A modest amount of alcohol, such as one drink per week, is safe during any point in pregnancy.",false
+2026-274_q37,5,"Regular consumption of alcohol, such as one drink per day, is safe during any point in pregnancy.",false
+2026-274_q37,6,Alcohol consumption during pregnancy does not affect infant health because of a protective barrier between mother and fetus.,false
+2026-274_q4,1,"Giving everyone a fair shot at living there, including people moving in",false
+2026-274_q4,2,Putting current residents first,false
+2026-274_q4,3,Not sure,false
+2026-274_q5,1,Who makes decisions (Local officials or State agencies),false
+2026-274_q5,2,How decisions are made (Set rules or case-by-case basis),false
+2026-274_q5,3,Who can participate (All community members only or affected residents),false
+2026-274_q5,4,How public input is used (Whether public comments can influence the final decision),false
+2026-274_q5,5,Not sure,false
+2026-274_q6,1,Ring doorbell cameras,false
+2026-274_q6,2,Flock cameras,false
+2026-274_q6,3,Meta glasses,false
+2026-274_q6,4,Tapo security cameras,false
+2026-274_q6,5,Your phone,false
+2026-274_q6,6,Not sure,false
+2026-274_q7,1,Ban the use of AI. Strictly enforce these regulations,false
+2026-274_q7,2,Change student loan repayment to make payment conditional on employment and income,false
+2026-274_q7,3,"Make it easier to access unemployment benefits in the case of job loss or if young workers cannot find a job (e.g., by removing earnings and work experience requirements to qualify)",false
+2026-274_q7,4,Remove tax breaks or other incentives for data centers (and AI companies),false
+2026-274_q7,5,Provide free retraining programs for all workers to ensure optimal and safe AI use,false
+2026-274_q7,6,"Tax AI companies and data centers, redistributing that tax revenue using an AI dividend payment to all Americans",false
+2026-274_q7,7,Do nothing,false
+2026-274_q7,8,Not sure,false
+2026-274_q8,1,Yes- age 5 or under,false
+2026-274_q8,2,Yes- age 6-11,false
+2026-274_q8,3,Yes- age 12-17,false
+2026-274_q8,4,No,false
+2026-274_q9,1,United States,false
+2026-274_q9,2,Another country or territory,false
+2026-274_q9,3,Prefer not to answer,false
